@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Oslovování – tracker</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 17l5 5 11-12' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Přeskočit na obsah</a>
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="#/panel">Oslovování</a>
+      <nav aria-label="Hlavní navigace" id="nav">
+        <a href="#/panel" data-route="panel">Panel</a>
+        <a href="#/kontakty" data-route="kontakty">Kontakty</a>
+        <a href="#/sablony" data-route="sablony">Šablony</a>
+        <a href="#/data" data-route="data">Data</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" tabindex="-1"><noscript>Aplikace vyžaduje JavaScript.</noscript></main>
+  <footer class="foot">
+    Data jsou uložena jen v tomto prohlížeči (localStorage). Pravidelně je zálohujte exportem v sekci <a href="#/data">Data</a>.
+  </footer>
+
+  <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
+  <dialog id="dlg-import" aria-labelledby="imp-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
